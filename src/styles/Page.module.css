@@ -1,0 +1,30 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.center {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.details {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+.details img {
+  width: 300px;
+}
+
+.cart {
+  padding: 30px;
+}
+
+.cartItem {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+}

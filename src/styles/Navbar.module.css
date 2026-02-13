@@ -1,0 +1,17 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: #222;
+  color: white;
+}
+
+.nav a {
+  color: white;
+  margin-right: 20px;
+  text-decoration: none;
+}
+
+.nav button {
+  padding: 5px 10px;
+}
